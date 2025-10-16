@@ -15,7 +15,7 @@ class UsersTableSeeder extends Seeder
         $newUser = new User();
         $newUser->name = 'Test User';
         $newUser->email = 'test@example.com';
-        $newUser->password = bcrypt('password'); // fondamentale criptare la password
+        $newUser->password = bcrypt('password'); 
         $newUser->save();
     }
 }
